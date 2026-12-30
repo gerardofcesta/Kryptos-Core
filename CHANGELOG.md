@@ -8,6 +8,7 @@ What changes for the people who use Kryptos Core. If you have a clone or a fork 
 - **Code audit:** on Windows a folder junction, and on Linux and macOS a linked file, could make it read outside the chosen folder. It no longer follows links, even when they appear during the scan.
 - **Request limits:** a request without a valid key is refused before its body is read. The others stop at 20 MB (documents: 100 MB) and at 100 levels of nested JSON.
 - **Terminal commands:** `chat` and `open` send the key and the text only to the gateway started by you. When it is not running they say so and send nothing.
+- **Key files on Windows:** a permission given directly on the file, not through its folder, was left in place, so another account could keep reading the key. The whole access list is now replaced with your account only.
 - **Support bundle:** it no longer contains the path of the models folder. `serve` no longer prints every request.
 - **Prompt Firewall:** it masked only the messages, so tool definitions, schemas and field names went to the model as they were. It now covers the whole request. When it is on for everything, only `0`, `false`, `no` or `off` in the header turns it off.
 - **Prompt Firewall, what it recognizes:** IBANs split by line breaks or dots, emails with accents, and more kinds of keys. Images are no longer altered, ordinary text in capitals is no longer taken for an IBAN, and long unusual texts no longer block the program. An IBAN with missing or extra characters is no longer masked.

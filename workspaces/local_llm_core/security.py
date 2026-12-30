@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import ctypes
 import functools
 import json
 import logging
@@ -104,17 +105,34 @@ def _system_exe(name: str) -> str:
     return str(pathlib.Path(os.environ.get("SYSTEMROOT", r"C:\Windows")) / "System32" / f"{name}.exe")
 
 
+def _replace_windows_acl(path: pathlib.Path) -> None:
+    """Replace the whole access list in one step, so that no earlier permission is left, inherited or not."""
+    if sys.platform != "win32":
+        raise OSError("Windows only")
+    advapi32 = ctypes.WinDLL("advapi32", use_last_error=True)
+    kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+    advapi32.SetFileSecurityW.argtypes = [ctypes.c_wchar_p, ctypes.c_ulong, ctypes.c_void_p]
+    kernel32.LocalFree.argtypes = [ctypes.c_void_p]
+    kernel32.LocalFree.restype = ctypes.c_void_p
+    # P: nothing is inherited from the folder. FR, FW: read and write.
+    sddl = f"D:P(A;;FRFW;;;{_windows_user_sid()})"
+    descriptor = ctypes.c_void_p()
+    if not advapi32.ConvertStringSecurityDescriptorToSecurityDescriptorW(
+        ctypes.c_wchar_p(sddl), ctypes.c_ulong(1), ctypes.byref(descriptor), None
+    ):
+        raise ctypes.WinError(ctypes.get_last_error())
+    try:
+        if not advapi32.SetFileSecurityW(str(path), 4, descriptor):  # 4: DACL_SECURITY_INFORMATION
+            raise ctypes.WinError(ctypes.get_last_error())
+    finally:
+        kernel32.LocalFree(descriptor)
+
+
 def restrict_token_file_acl(token_path: pathlib.Path) -> bool:
-    """Let only the current user read the file (`icacls` on Windows, `0600` on POSIX); warn if it fails."""
+    """Let only the current user read the file (access list on Windows, `0600` on POSIX); warn if it fails."""
     try:
         if sys.platform == "win32":
-            grant = f"*{_windows_user_sid()}:(R,W)"
-            subprocess.run(
-                [_system_exe("icacls"), str(token_path), "/inheritance:r", "/grant:r", grant],
-                timeout=10,
-                check=True,
-                **_subprocess_kwargs(),
-            )
+            _replace_windows_acl(token_path)
         else:
             os.chmod(token_path, 0o600)
     except (OSError, IndexError, subprocess.SubprocessError) as exc:
