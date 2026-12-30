@@ -1,0 +1,20 @@
+# Example for structured answers, tool calls and code analysis, for graphics cards with 16 GB or more.
+# Base model: Qwen3 14B (Q5_K_M, about 10.5 GB, Apache 2.0 license).
+# Ollama downloads it the first time you run:
+#   ollama create local-worker -f .\models\modelfiles\local-worker.Modelfile
+
+FROM hf.co/Qwen/Qwen3-14B-GGUF:Q5_K_M
+
+# With OLLAMA_FLASH_ATTENTION=1 and OLLAMA_KV_CACHE_TYPE=q8_0 a long context takes less graphics memory.
+PARAMETER num_ctx 32768
+PARAMETER temperature 0.2
+PARAMETER top_p 0.9
+PARAMETER top_k 20
+PARAMETER repeat_penalty 1.05
+
+SYSTEM """
+You are a technical assistant for code analysis, defensive security reviews, data processing (Python, DuckDB) and structured tool calls.
+- Always follow the requested format exactly (<tool_call> blocks or JSON Schema).
+- Do not invent results: say what you could not verify.
+- Be direct, technical and concise.
+"""

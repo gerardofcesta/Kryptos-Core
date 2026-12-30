@@ -1,0 +1,113 @@
+@import "./ui-kit/tokens.css";
+@import "./theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--kc-font-sans);
+    background-color: var(--kc-bg);
+    color: var(--kc-fg);
+  }
+}
+
+/* Safe Markdown rendering typography */
+.llm-prose {
+  line-height: 1.6;
+  color: var(--kc-fg);
+  font-size: 0.9rem;
+}
+
+.llm-prose h1 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0.5rem 0 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--kc-border);
+}
+
+.llm-prose h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 1rem 0 0.45rem;
+}
+
+.llm-prose h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin: 0.85rem 0 0.35rem;
+}
+
+.llm-prose p {
+  margin: 0.45rem 0;
+}
+
+.llm-prose ul,
+.llm-prose ol {
+  margin: 0.45rem 0 0.45rem 1.35rem;
+}
+
+.llm-prose ul {
+  list-style-type: disc;
+}
+
+.llm-prose ol {
+  list-style-type: decimal;
+}
+
+.llm-prose blockquote {
+  margin: 0.65rem 0;
+  padding: 0.5rem 0.85rem;
+  border-left: 3px solid var(--kc-primary);
+  background-color: var(--kc-surface-muted);
+  border-radius: 0 var(--kc-radius-sm) var(--kc-radius-sm) 0;
+  color: var(--kc-fg-muted);
+}
+
+.llm-prose pre {
+  margin: 0.6rem 0;
+  padding: 0.75rem;
+  border-radius: var(--kc-radius-md);
+  background-color: var(--kc-surface-muted);
+  border: 1px solid var(--kc-border);
+  overflow-x: auto;
+  font-family: var(--kc-font-mono);
+  font-size: 0.8rem;
+}
+
+.llm-prose code {
+  font-family: var(--kc-font-mono);
+  font-size: 0.85em;
+  background-color: var(--kc-surface-muted);
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+}
+
+.llm-prose pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.llm-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.82rem;
+}
+
+.llm-prose th,
+.llm-prose td {
+  border: 1px solid var(--kc-border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.llm-prose th {
+  background-color: var(--kc-surface-muted);
+  font-weight: 600;
+}

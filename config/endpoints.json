@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0",
+  "endpoints": {
+    "ollama": {
+      "enabled": true,
+      "baseUrl": "http://127.0.0.1:11434",
+      "openaiCompatibleUrl": "http://127.0.0.1:11434/v1",
+      "healthPath": "/api/tags",
+      "notes": "Main engine, for chat and tools. It does not run together with Colibri."
+    },
+    "colibriHeavyMoe": {
+      "enabled": true,
+      "baseUrl": "http://127.0.0.1:11435",
+      "openaiCompatibleUrl": "http://127.0.0.1:11435/v1",
+      "healthPath": "/health",
+      "notes": "Optional engine (Colibri v2.1.0) for models larger than the graphics memory. It does not run together with Ollama."
+    },
+    "offlineChatUI": {
+      "enabled": true,
+      "baseUrl": "http://127.0.0.1:8787",
+      "openaiCompatibleUrl": null,
+      "healthPath": "/",
+      "notes": "Web page of Kryptos Core"
+    },
+    "unifiedGateway": {
+      "enabled": true,
+      "baseUrl": "http://127.0.0.1:8787",
+      "openaiCompatibleUrl": "http://127.0.0.1:8787/v1",
+      "healthPath": "/v1/health",
+      "models": ["auto", "local-fast", "local-balanced", "local-heavy"],
+      "notes": "OpenAI-compatible gateway of Kryptos Core. The names in 'models' point to the installed models."
+    },
+    "lmstudio": {
+      "enabled": true,
+      "baseUrl": "http://127.0.0.1:1234",
+      "openaiCompatibleUrl": "http://127.0.0.1:1234/v1",
+      "healthPath": "/v1/models",
+      "notes": "Optional: the local server of LM Studio"
+    },
+    "llamacpp": {
+      "enabled": false,
+      "baseUrl": "http://127.0.0.1:8080",
+      "openaiCompatibleUrl": "http://127.0.0.1:8080/v1",
+      "healthPath": "/health",
+      "notes": "Optional. On Windows: winget install ggml.llamacpp"
+    }
+  }
+}

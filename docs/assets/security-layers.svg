@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 292" width="960" height="292" role="img" aria-label="Path of a request in Kryptos Core: entry, permissions, personal data, model, answer">
+  <rect width="960" height="292" fill="#101113"/>
+  <g transform="translate(40 32) scale(0.5)"><rect width="64" height="64" rx="16" fill="#edeef0"/><path d="M0 22h24l16 20h6" fill="none" stroke="#101113" stroke-width="6"/><rect x="42" y="35" width="14" height="14" rx="3" fill="#dda03a"/></g>
+  <text x="84" y="54" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="start">Kryptos Core: the path of a request</text>
+  <path d="M45 112H765" fill="none" stroke="#edeef0" stroke-width="2"/>
+  <rect x="40.0" y="107.0" width="10" height="10" rx="2" fill="#edeef0"/>
+  <text x="40" y="146" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">Entry</text>
+  <text x="40" y="176" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Local address only</text>
+  <text x="40" y="200" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Origin checked</text>
+  <text x="40" y="224" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Key required</text>
+  <rect x="220.0" y="107.0" width="10" height="10" rx="2" fill="#edeef0"/>
+  <text x="220" y="146" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">Permissions</text>
+  <text x="220" y="176" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">One key per program</text>
+  <text x="220" y="200" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Listed routes only</text>
+  <text x="220" y="224" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Revoked at once</text>
+  <rect x="400.0" y="107.0" width="10" height="10" rx="2" fill="#edeef0"/>
+  <text x="400" y="146" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">Personal data</text>
+  <text x="400" y="176" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Filter, off by default</text>
+  <text x="400" y="200" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">IBAN, tax code, email</text>
+  <text x="400" y="224" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Keys never come back</text>
+  <rect x="580.0" y="107.0" width="10" height="10" rx="2" fill="#edeef0"/>
+  <text x="580" y="146" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">Model</text>
+  <text x="580" y="176" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Local engines only</text>
+  <text x="580" y="200" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Cloud models refused</text>
+  <text x="580" y="224" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Cannot run commands</text>
+  <rect x="760.0" y="107.0" width="10" height="10" rx="2" fill="#dda03a"/>
+  <text x="760" y="146" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">Answer</text>
+  <text x="760" y="176" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Page cited and marked</text>
+  <text x="760" y="200" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Chat not saved to disk</text>
+  <text x="760" y="224" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Memory cleared where possible</text>
+  <text x="40" y="268" fill="#a1a4ab" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="start">Limits of each step: SECURITY.md</text>
+</svg>

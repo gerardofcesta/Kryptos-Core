@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="Kryptos Core architecture: what you use, the gateway on this computer, the local engines">
+  <rect width="960" height="400" fill="#101113"/>
+  <g transform="translate(40 32) scale(0.5)"><rect width="64" height="64" rx="16" fill="#edeef0"/><path d="M0 22h24l16 20h6" fill="none" stroke="#101113" stroke-width="6"/><rect x="42" y="35" width="14" height="14" rx="3" fill="#dda03a"/></g>
+  <text x="84" y="54" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="start">Kryptos Core: how the parts connect</text>
+  <path d="M40 112H920" fill="none" stroke="#35373d" stroke-width="1"/>
+  <rect x="40.0" y="107.0" width="10" height="10" rx="2" fill="#edeef0"/>
+  <text x="40" y="146" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">What you use</text>
+  <text x="40" y="178" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Desktop window or browser</text>
+  <text x="40" y="206" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Terminal: serve, chat, doctor</text>
+  <text x="40" y="234" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Editors and MCP programs</text>
+  <text x="40" y="340" fill="#a1a4ab" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="start">a separate key for each connected program</text>
+  <rect x="350.0" y="107.0" width="10" height="10" rx="2" fill="#edeef0"/>
+  <text x="350" y="146" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">Kryptos Core on 127.0.0.1</text>
+  <text x="350" y="178" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Checks: address, origin, key</text>
+  <text x="350" y="206" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Prompt Firewall, optional</text>
+  <text x="350" y="234" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Documents: search, pages, citations</text>
+  <text x="350" y="262" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Models: download, fit, comparison</text>
+  <text x="350" y="290" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Queued jobs, code audit</text>
+  <text x="350" y="340" fill="#a1a4ab" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="start">documents in memory only, unless archived</text>
+  <rect x="690.0" y="107.0" width="10" height="10" rx="2" fill="#edeef0"/>
+  <text x="690" y="146" fill="#edeef0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">Local engines</text>
+  <text x="690" y="178" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Ollama</text>
+  <text x="690" y="206" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">LM Studio, llama.cpp</text>
+  <text x="690" y="234" fill="#c4c6cb" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start">Colibri, for very large models</text>
+  <text x="690" y="340" fill="#a1a4ab" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="start">installed by you, one tier at a time</text>
+  <path d="M45 112H685" fill="none" stroke="#edeef0" stroke-width="2"/>
+  <path d="M340 136V350" fill="none" stroke="#35373d" stroke-width="1"/>
+  <path d="M680 136V350" fill="none" stroke="#35373d" stroke-width="1"/>
+  <text x="40" y="376" fill="#a1a4ab" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="start">Nothing here opens an address outside this computer, except for a model that you ask to download.</text>
+</svg>

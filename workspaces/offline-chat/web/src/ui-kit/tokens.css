@@ -1,0 +1,76 @@
+/* Base design tokens */
+
+:root {
+  /* Typography */
+  --kc-font-sans: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --kc-font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Surfaces & Text (Light) */
+  --kc-bg: #f8fafc;
+  --kc-surface: #ffffff;
+  --kc-surface-muted: #f1f5f9;
+  --kc-surface-elevated: #ffffff;
+  --kc-fg: #0f172a;
+  --kc-fg-muted: #475569;
+  --kc-fg-subtle: #64748b;
+  --kc-border: #e2e8f0;
+  --kc-border-strong: #cbd5e1;
+
+  /* Brand / Primary */
+  --kc-primary: #2563eb;
+  --kc-primary-hover: #1d4ed8;
+  --kc-primary-fg: #ffffff;
+
+  /* Semantic Status */
+  --kc-success: #15803d;
+  --kc-success-bg: #dcfce7;
+  --kc-warning: #b45309;
+  --kc-warning-bg: #fef3c7;
+  --kc-danger: #dc2626;
+  --kc-danger-hover: #b91c1c;
+  --kc-danger-bg: #fee2e2;
+  --kc-info: #0369a1;
+  --kc-info-bg: #e0f2fe;
+  --kc-ai: #6d28d9;
+  --kc-ai-bg: #ede9fe;
+
+  /* Radii & Shadows */
+  --kc-radius-sm: 0.375rem;
+  --kc-radius-md: 0.5rem;
+  --kc-radius-lg: 0.75rem;
+  --kc-radius-pill: 9999px;
+  --kc-shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+  --kc-shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.08);
+}
+
+.dark,
+[data-theme="dark"] {
+  --kc-bg: #0b1120;
+  --kc-surface: #111827;
+  --kc-surface-muted: #1e293b;
+  --kc-surface-elevated: #1f2937;
+  --kc-fg: #f8fafc;
+  --kc-fg-muted: #cbd5e1;
+  --kc-fg-subtle: #94a3b8;
+  --kc-border: #1e293b;
+  --kc-border-strong: #334155;
+
+  --kc-primary: #3b82f6;
+  --kc-primary-hover: #2563eb;
+  --kc-primary-fg: #ffffff;
+
+  --kc-success: #4ade80;
+  --kc-success-bg: rgba(21, 128, 61, 0.22);
+  --kc-warning: #fbbf24;
+  --kc-warning-bg: rgba(180, 83, 9, 0.24);
+  --kc-danger: #f87171;
+  --kc-danger-hover: #ef4444;
+  --kc-danger-bg: rgba(220, 38, 38, 0.22);
+  --kc-info: #38bdf8;
+  --kc-info-bg: rgba(3, 105, 161, 0.24);
+  --kc-ai: #c4b5fd;
+  --kc-ai-bg: rgba(109, 40, 217, 0.25);
+
+  --kc-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.35);
+  --kc-shadow-md: 0 6px 16px -2px rgba(0, 0, 0, 0.45);
+}

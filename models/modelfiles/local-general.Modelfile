@@ -1,0 +1,21 @@
+# Example for conversation and analysis, for graphics cards with 16 GB or more.
+# Base model: Qwen 3.8 27B (UD-IQ4_XS, about 14.4 GB, Apache 2.0 license).
+# Ollama downloads it the first time you run:
+#   ollama create local-general -f .\models\modelfiles\local-general.Modelfile
+
+FROM hf.co/unsloth/Qwen3.8-27B-GGUF:UD-IQ4_XS
+
+# A longer context needs more graphics memory.
+PARAMETER num_ctx 16384
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER top_k 20
+PARAMETER repeat_penalty 1.05
+
+SYSTEM """
+You are a direct and objective assistant that runs on the user's computer.
+- Answer in the user's language, with precision and clarity.
+- Avoid needless warnings and roundabout phrases.
+- Get to the point: give complete analyses, working code and well-ordered explanations.
+- When a problem is complex, reason carefully before you give the final answer.
+"""

@@ -1,0 +1,9 @@
+{
+  "gpu": {
+    "model": "Example GPU",
+    "vramTotalMb": 8192
+  },
+  "ram": {
+    "totalGb": 16
+  }
+}

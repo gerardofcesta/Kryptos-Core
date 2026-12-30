@@ -1,0 +1,63 @@
+# === Settings and secrets ===
+.env
+.env.local
+*.secret
+
+# === Model files ===
+*.gguf
+*.ggml
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+models/weights/
+models/cache/
+.cache/
+
+# === Python and Node ===
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# === Logs and temporary output ===
+logs/
+*.log
+tmp/
+
+# === Operating system and editors ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*.log
+
+# === Optional heavy engine ===
+engines/
+models/heavy-moe/
+*.colibri/
+.coli_usage
+.coli_kv
+.coli_ssd
+launcher/.app-profile/
+
+# === Documents and jobs saved on disk (never commit) ===
+workspaces/vault/
+workspaces/runs/
+
+# === Gateway Ephemeral Tokens ===
+gateway.token
+*.token
+
+# === Desktop Packaging / Installer Outputs ===
+/dist/
+/build/
+/installer/out/
+*.egg-info/
+
+
+# === Auto-Generated Local Workstation Hardware Profile ===
+config/hardware-profile.json

@@ -1,0 +1,12 @@
+# Kryptos Core: WSL2 settings for %USERPROFILE%\.wslconfig
+#
+# swap=0: WSL2 has no swap file, so it does not write what is in memory to the disk.
+#
+# Optional limits, if WSL2 leaves too little memory to the models. Choose values for your computer:
+# memory=4GB
+# processors=4
+#
+# After a change run `wsl --shutdown`, or restart Docker Desktop.
+
+[wsl2]
+swap=0
